@@ -221,6 +221,10 @@ curl -fsS http://localhost:38473/api/rooms
 
 备份 `SONOS_DATA_DIR` 或 Docker 的 `sonos-data` 卷可保留登录会话与最近播放。登录会话含 Cookie，应作为凭据妥善保存；浏览器歌单缓存与服务端数据分别存储。
 
+## 维护者文档
+
+首次接手请读[维护与HomeCore协议](docs/maintainer-handoff.md)、[样式规范](docs/design-system.md)和[交互回归](docs/interaction-regressions.md)。HomeCore查询/控制使用本机HTTP；服务启停label与通用模板的差异在维护手册中说明。
+
 ## 开发与测试
 
 ```sh
