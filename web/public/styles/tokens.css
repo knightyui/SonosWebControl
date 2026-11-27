@@ -37,9 +37,11 @@
 }
 
 :root {
-  --font-system: Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --font-system: -apple-system,BlinkMacSystemFont,"SF Pro Text","PingFang SC","Hiragino Sans GB",Inter,"Segoe UI",sans-serif;
   color-scheme: dark;
   font-family: var(--font-system);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   color: #f3f4f7;
   --page-bg: #181f21;
   --page-glow: #2b393b;

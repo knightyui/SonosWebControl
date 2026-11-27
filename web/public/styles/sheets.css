@@ -419,9 +419,17 @@ dialog::backdrop {
 }
 
 .room-entry {
-  padding: var(--space-4) 2px;
-  border-top: 1px solid var(--border);
-  border-top-color: var(--sonos-line);
+  padding: var(--space-4) 14px;
+  margin-top: 8px;
+  border: 1px solid var(--sonos-line);
+  border-radius: var(--radius-card);
+  background: #ffffff06;
+  transition: border-color var(--motion-fast) ease,background-color var(--motion-fast) ease;
+}
+
+.room-entry:has(.room-row button:disabled) {
+  border-color: color-mix(in srgb,var(--accent) 36%,transparent);
+  background: color-mix(in srgb,var(--accent) 8%,#ffffff06);
 }
 
 .utility-action:hover {

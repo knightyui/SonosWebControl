@@ -44,7 +44,8 @@
   .mobile-dock::before,
   .mobile-dock::after,
   .controls::after,
-  .search-bottom-nav::after {
+  .search-bottom-nav::after,
+  .ambient img {
     display: none;
   }
   dialog[open]::backdrop {

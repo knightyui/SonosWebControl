@@ -1475,3 +1475,59 @@
     font-size: 23px;
   }
 }
+
+@media (min-width:1080px) {
+  .shell {
+    max-width: 1320px;
+    display: grid;
+    grid-template-columns: minmax(340px,400px) minmax(0,1fr);
+    column-gap: clamp(28px,3.5vw,52px);
+    align-items: start;
+  }
+  .top,
+  footer {
+    grid-column: 1 / -1;
+  }
+  .player {
+    grid-column: 1;
+    position: sticky;
+    top: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 22px;
+    margin-bottom: 0;
+    border: 1px solid var(--glass-edge);
+    border-radius: 28px;
+    background: var(--glass-fill);
+    box-shadow: var(--glass-shadow);
+    -webkit-backdrop-filter: var(--glass-blur);
+    backdrop-filter: var(--glass-blur);
+  }
+  .player-art {
+    width: clamp(190px,calc(100dvh - 490px),340px);
+    max-width: 100%;
+    margin: 0 auto;
+  }
+  .player h1 {
+    font-size: clamp(24px,2vw,30px);
+    margin: 10px 0 4px;
+  }
+  .player #track-artist {
+    font-size: 16px;
+    margin-bottom: 14px;
+  }
+  .player-lyric {
+    margin-bottom: 14px;
+  }
+  .player .controls {
+    margin: 16px 0 12px;
+  }
+  .library {
+    grid-column: 2;
+    padding: 4px 0 40px;
+  }
+  .mini-player {
+    display: none !important;
+  }
+}

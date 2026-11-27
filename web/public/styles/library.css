@@ -487,9 +487,14 @@
   box-shadow: 0 4px 12px #0003;
 }
 
+.song-entry:has(.song.now-playing) {
+  background: color-mix(in srgb,var(--accent) 11%,transparent);
+  border-radius: 14px;
+}
+
 .song.now-playing .song-name {
   font-weight: 750;
-  color: #f4fbfe;
+  color: color-mix(in srgb,var(--accent) 78%,white);
 }
 
 .song.now-playing .song-name::before {

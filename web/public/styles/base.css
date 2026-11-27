@@ -55,6 +55,32 @@
   box-sizing: border-box;
 }
 
+.ambient {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ambient img {
+  position: absolute;
+  inset: -16%;
+  width: 132%;
+  height: 132%;
+  object-fit: cover;
+  filter: blur(88px) saturate(1.22);
+  opacity: .24;
+  transform: translateZ(0);
+}
+
+.ambient::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,rgb(8 10 12/.18),rgb(8 10 12/.64) 68%,rgb(8 10 12/.82));
+}
+
 .live-dot {
   display: inline-block;
   width: 7px;
